@@ -8,7 +8,7 @@ const resourceLinks = [
   {
     text: "As promised, here's the n8n JSON file:",
     label: 'Click here to download',
-    href: '#',
+    href: 'https://docs.google.com/document/d/1VN7rWqVuK2FOcqb8cile3Bz7wc2ytCVnOqhSEqBu_ZA/edit?tab=t.0',
   },
   {
     text: 'Try CrispAI here:',

@@ -1,6 +1,7 @@
 import React from 'react'
 function Header() {
-  const navItems = ['Resources', 'Workflows', 'Community', 'Pricing']
+  //const navItems = ['Resources', 'Workflows', 'Community', 'Pricing']
+  const navItems = ['Resources']
 
   return (
     <header>
