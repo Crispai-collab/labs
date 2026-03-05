@@ -11,7 +11,12 @@ const resourceLinks = [
     href: '/WhatsApp%20Video%202026-03-02%20at%2014.44.09.mp4',
   },
   {
-    text: 'Step 3: Import the n8n JSON file:',
+    text: 'Step 3: View JSON import guide image:',
+    label: 'Open guide image',
+    href: '/Pasted%20image.png',
+  },
+  {
+    text: 'Step 4: Import the n8n JSON file:',
     label: 'Click here to import',
     href: 'https://docs.google.com/document/d/1VN7rWqVuK2FOcqb8cile3Bz7wc2ytCVnOqhSEqBu_ZA/edit?tab=t.0',
   },
@@ -49,25 +54,7 @@ function ResourceCard() {
           ))}
         </ul>
 
-        <div className="preview-wrap">
-          <div className="preview-bar">
-            <span className="dot red" />
-            <span className="dot yellow" />
-            <span className="dot green" />
-          </div>
-          <div className="preview-body">
-            <span className="preview-badge">CrispAI</span>
-            <h2>
-              Limitless web data
-              <br />
-              infrastructure for <span>AI & BI</span>
-            </h2>
-            <p>Universal compatibility with all AI/ML workflows and data infrastructure</p>
-            <a href="https://marketplace.crispai.ca/" className="preview-cta">
-              Get Started Free →
-            </a>
-          </div>
-        </div>
+        
 
         <p className="caption">
           <strong>CrispAI</strong> - Universal compatibility with all AI/ML workflows and data infrastructure
