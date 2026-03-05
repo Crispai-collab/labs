@@ -21,7 +21,7 @@ function Footer() {
           <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="24" alt="Instagram" />
         </a>
         <a
-          href="https://chat.whatsapp.com/IX9zZ5uuaLy1tvHoNRTwJh?mode=ems_copy_t"
+          href="https://chat.whatsapp.com/HD9KnzMsodrAjrX1ZWn7u2?mode=ems_copy_t"
           aria-label="WhatsApp"
           target="_blank"
           rel="noopener noreferrer"
