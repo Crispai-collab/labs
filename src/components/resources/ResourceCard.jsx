@@ -1,13 +1,18 @@
 import React from 'react'
 const resourceLinks = [
-  // {
-  //   text: "As promised, here's the video guide on how to setup CrispAI + n8n workflow:",
-  //   label: 'Click here to watch',
-  //   href: '#',
-  // },
   {
-    text: "As promised, here's the n8n JSON file:",
-    label: 'Click here to download',
+    text: 'Step 1: Create your n8n account (template):',
+    label: 'Create account',
+    href: 'https://n8n.io/',
+  },
+  {
+    text: 'Step 2: Watch the full setup guide:',
+    label: 'Click here to watch',
+    href: '/WhatsApp%20Video%202026-03-02%20at%2014.44.09.mp4',
+  },
+  {
+    text: 'Step 3: Import the n8n JSON file:',
+    label: 'Click here to import',
     href: 'https://docs.google.com/document/d/1VN7rWqVuK2FOcqb8cile3Bz7wc2ytCVnOqhSEqBu_ZA/edit?tab=t.0',
   },
   // {
