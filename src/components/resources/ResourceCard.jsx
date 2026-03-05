@@ -56,9 +56,7 @@ function ResourceCard() {
 
         
 
-        <p className="caption">
-          <strong>CrispAI</strong> - Universal compatibility with all AI/ML workflows and data infrastructure
-        </p>
+        
       </div>
     </div>
   )
