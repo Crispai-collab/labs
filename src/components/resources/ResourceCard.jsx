@@ -1,7 +1,7 @@
 import React from 'react'
 const resourceLinks = [
   {
-    text: 'Step 1: Create your n8n account (template):',
+    text: 'Step 1: Create your n8n account:',
     label: 'Create account',
     href: 'https://n8n.io/',
   },
