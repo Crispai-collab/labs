@@ -6,7 +6,7 @@ function Hero() {
       <h1>
         CrispAI <em>+</em> n8n
       </h1>
-      <p className="hero-sub">Everything you need to set up your AI-powered data workflow</p>
+      <p className="hero-sub">Practical AI For Your Everyday Use</p>
     </section>
   )
 }
