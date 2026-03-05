@@ -6,7 +6,7 @@ const resourceLinks = [
     href: 'https://n8n.io/',
   },
   {
-    text: 'Step 2: Watch the full setup guide:',
+    text: 'Step 2: Watch demo:',
     label: 'Click here to watch',
     href: '/WhatsApp%20Video%202026-03-02%20at%2014.44.09.mp4',
   },
