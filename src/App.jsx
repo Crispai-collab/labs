@@ -2,7 +2,223 @@ import React from 'react'
 import ResourcesPage from './components/ResourcesPage'
 
 function App() {
-  return <ResourcesPage />
+  const currentPath = window.location.pathname
+
+  const homeCards = [
+    {
+      title: 'Appointment Booking Agent',
+      links: [
+        {
+          text: 'Open appointment booking page:',
+          label: 'Go to Appointment Booking',
+          href: '/appointmentbooking',
+        },
+      ],
+    },
+    {
+      title: 'Email Scrapper',
+      links: [
+        {
+          text: 'Open email scrapper page:',
+          label: 'Go to Email Scrapper',
+          href: '/emailscrapper',
+        },
+      ],
+    },
+    {
+      title: 'Outbound Call Agent',
+      links: [
+        {
+          text: 'Open outbound call agent page:',
+          label: 'Go to Outbound Call Agent',
+          href: '/outbound',
+        },
+      ],
+    },
+    {
+      title: 'Business Intelligence Agent',
+      links: [
+        {
+          text: 'Open business intelligence page:',
+          label: 'Go to Business Intelligence',
+          href: '/businessintelligence',
+        },
+      ],
+    },
+  ]
+
+  const appointmentCards = [
+    {
+      title: 'Appointment Booking Agent',
+      links: [
+        {
+          text: 'Step 1: Create your n8n account:',
+          label: 'Create account',
+          href: 'https://n8n.io/',
+          newTab: true,
+        },
+        {
+          text: 'Step 2: Watch demo:',
+          label: 'Click here to watch',
+          href: '/WhatsApp%20Video%202026-03-02%20at%2014.44.09.mp4',
+          newTab: true,
+        },
+        {
+          text: 'Step 3: View JSON import guide image:',
+          label: 'Open guide image',
+          href: '/Pasted%20image.png',
+          newTab: true,
+        },
+        {
+          text: 'Step 4: Import the n8n JSON file:',
+          label: 'Click here to import',
+          href: 'https://docs.google.com/document/d/1VN7rWqVuK2FOcqb8cile3Bz7wc2ytCVnOqhSEqBu_ZA/edit?tab=t.0',
+          newTab: true,
+        },
+      ],
+    },
+  ]
+
+  const outboundCards = [
+    {
+      title: 'Outbound Call Agent',
+      links: [
+        {
+          text: 'Step 1: Create your n8n account:',
+          label: 'Create account',
+          href: 'https://n8n.io/',
+          newTab: true,
+        },
+        {
+          text: 'Step 2: View JSON import guide image:',
+          label: 'Open guide image',
+          href: '/Pasted%20image.png',
+          newTab: true,
+        },
+        {
+          text: 'Step 3: Import the n8n JSON file:',
+          label: 'Click here to import',
+          href: 'https://docs.google.com/document/d/1FY8RCAyc_yyWcWUqhCva4tRyUHo7oCEuHIi0t85MLKs/edit?tab=t.0',
+          newTab: true,
+        },
+      ],
+    },
+  ]
+
+  const emailCards = [
+    {
+      title: 'Email Scrapper',
+      links: [
+        {
+          text: 'Access the Email Scrapper tool:',
+          label: 'Open Email Scrapper',
+          href: 'https://emailscrapper.crispai.ca/',
+          newTab: true,
+        },
+      ],
+    },
+  ]
+
+  const businessIntelligenceCards = [
+    {
+      title: 'Business Intelligence Agent',
+      links: [
+        {
+          text: 'Access the Business Intelligence page:',
+          label: 'Open Business Intelligence Agent',
+          href: 'https://businessintelligenceagent.crispai.ca/',
+          newTab: true,
+        },
+      ],
+      video: {
+        src: '/businessintelligence.mp4',
+        title: 'Business Intelligence walkthrough',
+      },
+    },
+  ]
+
+  const notFoundCards = [
+    {
+      title: 'Page Not Found',
+      links: [
+        {
+          text: 'Return to your resources home:',
+          label: 'Go Home',
+          href: '/',
+        },
+      ],
+    },
+  ]
+
+  if (currentPath === '/appointmentbooking') {
+    return (
+      <ResourcesPage
+        heroTag="Appointment Booking"
+        heroTitle="Appointment Booking Agent"
+        heroSubtitle="All setup resources for your appointment booking workflow"
+        cards={appointmentCards}
+        showNav={false}
+      />
+    )
+  }
+
+  if (currentPath === '/emailscrapper') {
+    return (
+      <ResourcesPage
+        heroTag="Email Scrapper"
+        heroTitle="Email Scrapper"
+        heroSubtitle="Dedicated page for your email scrapper workflow"
+        cards={emailCards}
+        showNav={false}
+      />
+    )
+  }
+
+  if (currentPath === '/outbound') {
+    return (
+      <ResourcesPage
+        heroTag="Outbound Calls"
+        heroTitle="Outbound Call Agent"
+        heroSubtitle="Dedicated page for your outbound call workflow"
+        cards={outboundCards}
+        showNav={false}
+      />
+    )
+  }
+
+  if (currentPath === '/businessintelligence') {
+    return (
+      <ResourcesPage
+        heroTag="Business Intelligence"
+        heroTitle="Business Intelligence Agent"
+        heroSubtitle="Access your BI page and walkthrough resources"
+        cards={businessIntelligenceCards}
+        showNav={false}
+      />
+    )
+  }
+
+  if (currentPath !== '/') {
+    return (
+      <ResourcesPage
+        heroTag="Error"
+        heroTitle="Route Not Found"
+        heroSubtitle="Use the link below to return to your resource pages"
+        cards={notFoundCards}
+        showNav={false}
+      />
+    )
+  }
+
+  return (
+    <ResourcesPage
+      heroTag="Resources"
+      heroTitle="CrispAI + n8n"
+      heroSubtitle="Choose a resource page for appointment booking, email scrapper, outbound calls, or business intelligence"
+      cards={homeCards}
+      showNav={true}
+    />
+  )
 }
 
 export default App
