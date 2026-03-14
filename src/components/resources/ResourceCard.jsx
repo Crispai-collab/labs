@@ -1,4 +1,5 @@
 import React from 'react'
+
 const placeholders = [
   {
     title: 'Appointment Booking Agent',
@@ -52,13 +53,27 @@ const placeholders = [
   },
   {
     title: 'Email Scrapper',
-    links: [
+      links: [
       {
         text: 'Access the Email Scrapper tool:',
         label: 'Open Email Scrapper',
         href: 'https://emailscrapper.crispai.ca/',
       },
     ],
+  },
+  {
+    title: 'Business Intelligence Agent',
+    links: [
+      {
+        text: 'Access the Business Intelligence page:',
+        label: 'Open Business Intelligence Agent',
+        href: 'https://businessintelligenceagent.crispai.ca/',
+      },
+    ],
+    video: {
+      src: '/businessintelligence.mp4',
+      title: 'Business Intelligence walkthrough',
+    },
   },
 ]
 
@@ -76,11 +91,24 @@ function ResourceCard() {
               <li key={resource.text}>
                 <span className="bullet" />
                 <span>
-                  {resource.text} <a href={resource.href}>{resource.label}</a>
+                  {resource.text}{' '}
+                  <a href={resource.href} target="_blank" rel="noopener noreferrer">
+                    {resource.label}
+                  </a>
                 </span>
               </li>
             ))}
           </ul>
+
+          {placeholder.video ? (
+            <div className="media-block">
+              <h3 className="media-title">{placeholder.video.title}</h3>
+              <video className="resource-video" controls preload="metadata">
+                <source src={placeholder.video.src} type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+          ) : null}
         </div>
       ))}
     </div>
