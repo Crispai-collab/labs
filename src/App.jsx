@@ -3,6 +3,7 @@ import ResourcesPage from './components/ResourcesPage'
 
 function App() {
   const currentPath = window.location.pathname
+  const walkthroughVideoSrc = '/WhatsApp%20Video%202026-03-02%20at%2014.44.09.mp4'
 
   const homeCards = [
     {
@@ -131,7 +132,7 @@ function App() {
         },
       ],
       video: {
-        src: '/businessintelligence.mp4',
+        src: walkthroughVideoSrc,
         title: 'Business Intelligence walkthrough',
       },
     },
