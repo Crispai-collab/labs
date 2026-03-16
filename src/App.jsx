@@ -64,13 +64,13 @@ function App() {
           newTab: true,
         },
         {
-          text: 'Step 3: View JSON import guide image:',
-          label: 'Open guide image',
+          text: 'Step 3: Click to view how to import:',
+          label: 'Click here to Open',
           href: '/Pasted%20image.png',
           newTab: true,
         },
         {
-          text: 'Step 4: Import the n8n JSON file:',
+          text: 'Step 4: Click here to import Json workflow:',
           label: 'Click here to import',
           href: 'https://docs.google.com/document/d/1VN7rWqVuK2FOcqb8cile3Bz7wc2ytCVnOqhSEqBu_ZA/edit?tab=t.0',
           newTab: true,
@@ -90,13 +90,13 @@ function App() {
           newTab: true,
         },
         {
-          text: 'Step 2: View JSON import guide image:',
-          label: 'Open guide image',
+          text: 'Step 2: Click here to view the import guide:',
+          label: 'Click here to Open',
           href: '/Pasted%20image.png',
           newTab: true,
         },
         {
-          text: 'Step 3: Import the n8n JSON file:',
+          text: 'Step 3: Click here to import the n8n JSON file:',
           label: 'Click here to import',
           href: 'https://docs.google.com/document/d/1FY8RCAyc_yyWcWUqhCva4tRyUHo7oCEuHIi0t85MLKs/edit?tab=t.0',
           newTab: true,
