@@ -62,12 +62,6 @@ function App() {
           newTab: true,
         },
         {
-          text: 'Step 2: Watch demo:',
-          label: 'Click here to watch',
-          href: appointmentVideoSrc,
-          newTab: true,
-        },
-        {
           text: 'Step 2: Click to view how to import:',
           label: 'Click here to Open',
           href: '/Pasted%20image.png',
