@@ -3,7 +3,10 @@ import ResourcesPage from './components/ResourcesPage'
 
 function App() {
   const currentPath = window.location.pathname
-  const walkthroughVideoSrc = '/WhatsApp%20Video%202026-03-02%20at%2014.44.09.mp4'
+  const appointmentVideoSrc = '/appointment.mp4'
+  const outboundVideoSrc = '/outbound.mp4'
+  const emailVideoSrc = '/emailscrapper.mp4'
+  const businessIntelligenceVideoSrc = '/bussinessintelligence.mp4'
 
   const homeCards = [
     {
@@ -61,22 +64,26 @@ function App() {
         {
           text: 'Step 2: Watch demo:',
           label: 'Click here to watch',
-          href: '/WhatsApp%20Video%202026-03-02%20at%2014.44.09.mp4',
+          href: appointmentVideoSrc,
           newTab: true,
         },
         {
-          text: 'Step 3: Click to view how to import:',
+          text: 'Step 2: Click to view how to import:',
           label: 'Click here to Open',
           href: '/Pasted%20image.png',
           newTab: true,
         },
         {
-          text: 'Step 4: Click here to import Json workflow:',
+          text: 'Step 3: Click here to import Json workflow:',
           label: 'Click here to import',
           href: 'https://docs.google.com/document/d/1VN7rWqVuK2FOcqb8cile3Bz7wc2ytCVnOqhSEqBu_ZA/edit?tab=t.0',
           newTab: true,
         },
       ],
+      video: {
+        src: appointmentVideoSrc,
+        title: 'Appointment Booking walkthrough',
+      },
     },
   ]
 
@@ -103,6 +110,10 @@ function App() {
           newTab: true,
         },
       ],
+      video: {
+        src: outboundVideoSrc,
+        title: 'Outbound Call walkthrough',
+      },
     },
   ]
 
@@ -117,6 +128,10 @@ function App() {
           newTab: true,
         },
       ],
+      video: {
+        src: emailVideoSrc,
+        title: 'Email Scrapper walkthrough',
+      },
     },
   ]
 
@@ -132,7 +147,7 @@ function App() {
         },
       ],
       video: {
-        src: walkthroughVideoSrc,
+        src: businessIntelligenceVideoSrc,
         title: 'Business Intelligence walkthrough',
       },
     },
