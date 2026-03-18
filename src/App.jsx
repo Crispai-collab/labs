@@ -155,7 +155,7 @@ function App() {
         {
           type: 'video',
           src: emailVideoSrc,
-          title: 'Email Scrapper walkthrough 📞',
+          title: 'CrispAI Email Scrapper walkthrough',
           noDividerTop: true,
         },
       ],
