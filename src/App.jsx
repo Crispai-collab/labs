@@ -152,7 +152,7 @@ function App() {
         {
           type: 'video',
           src: emailVideoSrc,
-          title: 'Email Scrapper walkthrough',
+          title: 'Email Scrapper walkthrough 📞',
         },
       ],
     },
