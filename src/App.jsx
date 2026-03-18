@@ -5,7 +5,7 @@ function App() {
   const currentPath = window.location.pathname
   const appointmentVideoSrc = '/appointment.mp4'
   const outboundVideoSrc = '/outbound.mp4'
-  const emailVideoSrc = '/emailscrapper.mp4'
+  const emailVideoSrc = '/emailscrapper1.mp4'
   const businessIntelligenceVideoSrc = '/bussinessintelligence.mp4'
 
   const homeCards = [
@@ -116,7 +116,25 @@ function App() {
       title: 'Email Scrapper',
       links: [
         {
-          text: 'Access the Email Scrapper tool:',
+          text: 'Step 1: Create your n8n account:',
+          label: 'Create account',
+          href: 'https://n8n.io/',
+          newTab: true,
+        },
+        {
+          text: 'Step 2: Click to view how to import:',
+          label: 'Click here to Open',
+          href: '/Pasted%20image.png',
+          newTab: true,
+        },
+        {
+          text: 'Step 3: Click here to import Json workflow:',
+          label: 'Click here to import',
+          href: 'https://docs.google.com/document/d/1VN7rWqVuK2FOcqb8cile3Bz7wc2ytCVnOqhSEqBu_ZA/edit?tab=t.0',
+          newTab: true,
+        },
+        {
+          text: 'Step 4: Access the Email Scrapper tool:',
           label: 'Open Email Scrapper',
           href: 'https://emailscrapper.crispai.ca/',
           newTab: true,
