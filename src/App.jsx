@@ -148,11 +148,13 @@ function App() {
           label: 'Open Email Scrapper',
           href: 'https://emailscrapper.crispai.ca/',
           newTab: true,
+          dividerBefore: true,
         },
         {
           type: 'video',
           src: emailVideoSrc,
           title: 'Email Scrapper walkthrough 📞',
+          noDividerTop: true,
         },
       ],
     },

@@ -2,7 +2,10 @@ import React from 'react'
 
 function ResourceCard({ cards }) {
   const renderLink = (resource) => (
-    <li key={resource.key ?? resource.href}>
+    <li
+      key={resource.key ?? resource.href}
+      className={resource.dividerBefore ? 'link-item link-item-divider' : 'link-item'}
+    >
       <span className="bullet" />
       <span>
         {resource.text}{' '}
@@ -18,7 +21,10 @@ function ResourceCard({ cards }) {
   )
 
   const renderVideo = (video, key) => (
-    <div className="media-block" key={key ?? video.src}>
+    <div
+      className={video.noDividerTop ? 'media-block media-block-no-divider' : 'media-block'}
+      key={key ?? video.src}
+    >
       <h3 className="media-title">{video.title}</h3>
       <video className="resource-video" controls preload="metadata">
         <source src={video.src} type="video/mp4" />

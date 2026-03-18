@@ -201,6 +201,11 @@ nav a:hover {
   line-height: 1.5;
 }
 
+.link-item-divider {
+  border-top: 1.5px solid var(--sky-light);
+  padding-top: 24px;
+}
+
 .bullet {
   width: 8px;
   height: 8px;
@@ -331,6 +336,11 @@ nav a:hover {
 .media-block {
   border-top: 1.5px solid var(--sky-light);
   padding-top: 24px;
+}
+
+.media-block-no-divider {
+  border-top: 0;
+  padding-top: 0;
 }
 
 .media-title {
