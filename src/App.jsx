@@ -143,12 +143,14 @@ function App() {
           title: 'Email Scrapper setup walkthrough',
         },
         {
+          type: 'separator',
+        },
+        {
           type: 'link',
           text: 'Step 4: Specfficaly for you, Checkout CrispAI email scrapper:',
           label: 'Open Email Scrapper',
           href: 'https://emailscrapper.crispai.ca/',
           newTab: true,
-          dividerBefore: true,
         },
         {
           type: 'video',

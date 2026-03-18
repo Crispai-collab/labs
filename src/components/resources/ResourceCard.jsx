@@ -33,6 +33,8 @@ function ResourceCard({ cards }) {
     </div>
   )
 
+  const renderSeparator = (key) => <div className="content-separator" key={key} />
+
   return (
     <div className="container">
       {cards.map((card) => (
@@ -43,6 +45,10 @@ function ResourceCard({ cards }) {
 
           {card.items ? (
             card.items.map((item, index) => {
+              if (item.type === 'separator') {
+                return renderSeparator(`${card.title}-separator-${index}`)
+              }
+
               if (item.type === 'video') {
                 return renderVideo(item, `${card.title}-video-${index}`)
               }

@@ -206,6 +206,13 @@ nav a:hover {
   padding-top: 24px;
 }
 
+.content-separator {
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--sky-dark) 18%, var(--sky-light) 100%);
+  border-radius: 999px;
+  margin: 8px 0 24px;
+}
+
 .bullet {
   width: 8px;
   height: 8px;
