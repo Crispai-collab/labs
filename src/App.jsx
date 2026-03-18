@@ -147,7 +147,7 @@ function App() {
         },
         {
           type: 'link',
-          text: 'Step 4: Specfficaly for you, Checkout CrispAI email scrapper:',
+          text: 'Step 4: Specifficaly for you, Checkout CrispAI email scrapper:',
           label: 'Open Email Scrapper',
           href: 'https://emailscrapper.crispai.ca/',
           newTab: true,
