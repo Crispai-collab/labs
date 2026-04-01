@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://demo.crispai.ca/sitemap.xml
+Sitemap: https://labs.crispai.ca/sitemap.xml
