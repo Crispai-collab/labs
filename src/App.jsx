@@ -1,8 +1,11 @@
 import React from 'react'
 import ResourcesPage from './components/ResourcesPage'
+import Seo from './components/Seo'
+import { getSeoForPath } from './seo'
 
 function App() {
   const currentPath = window.location.pathname
+  const seo = getSeoForPath(currentPath)
   const appointmentVideoSrc = '/appointment.mp4'
   const outboundVideoSrc = '/outbound.mp4'
   const emailVideoSrc = '/emailscrapper.mp4'
@@ -195,72 +198,90 @@ function App() {
 
   if (currentPath === '/appointmentbooking') {
     return (
-      <ResourcesPage
-        heroTag="Appointment Booking"
-        heroTitle="Appointment Booking Agent"
-        heroSubtitle="All setup resources for your appointment booking workflow"
-        cards={appointmentCards}
-        showNav={false}
-      />
+      <>
+        <Seo {...seo} />
+        <ResourcesPage
+          heroTag="Appointment Booking"
+          heroTitle="Appointment Booking Agent"
+          heroSubtitle="All setup resources for your appointment booking workflow"
+          cards={appointmentCards}
+          showNav={false}
+        />
+      </>
     )
   }
 
   if (currentPath === '/emailscrapper') {
     return (
-      <ResourcesPage
-        heroTag="Email Scrapper"
-        heroTitle="Email Scrapper"
-        heroSubtitle="Dedicated page for your email scrapper workflow"
-        cards={emailCards}
-        showNav={false}
-      />
+      <>
+        <Seo {...seo} />
+        <ResourcesPage
+          heroTag="Email Scrapper"
+          heroTitle="Email Scrapper"
+          heroSubtitle="Dedicated page for your email scrapper workflow"
+          cards={emailCards}
+          showNav={false}
+        />
+      </>
     )
   }
 
   if (currentPath === '/outbound') {
     return (
-      <ResourcesPage
-        heroTag="Outbound Calls"
-        heroTitle="Outbound Call Agent"
-        heroSubtitle="Dedicated page for your outbound call workflow"
-        cards={outboundCards}
-        showNav={false}
-      />
+      <>
+        <Seo {...seo} />
+        <ResourcesPage
+          heroTag="Outbound Calls"
+          heroTitle="Outbound Call Agent"
+          heroSubtitle="Dedicated page for your outbound call workflow"
+          cards={outboundCards}
+          showNav={false}
+        />
+      </>
     )
   }
 
   if (currentPath === '/businessintelligence') {
     return (
-      <ResourcesPage
-        heroTag="Business Intelligence"
-        heroTitle="Business Intelligence Agent"
-        heroSubtitle="Access your BI page and walkthrough resources"
-        cards={businessIntelligenceCards}
-        showNav={false}
-      />
+      <>
+        <Seo {...seo} />
+        <ResourcesPage
+          heroTag="Business Intelligence"
+          heroTitle="Business Intelligence Agent"
+          heroSubtitle="Access your BI page and walkthrough resources"
+          cards={businessIntelligenceCards}
+          showNav={false}
+        />
+      </>
     )
   }
 
   if (currentPath !== '/') {
     return (
-      <ResourcesPage
-        heroTag="Error"
-        heroTitle="Route Not Found"
-        heroSubtitle="Use the link below to return to your resource pages"
-        cards={notFoundCards}
-        showNav={false}
-      />
+      <>
+        <Seo {...seo} />
+        <ResourcesPage
+          heroTag="Error"
+          heroTitle="Route Not Found"
+          heroSubtitle="Use the link below to return to your resource pages"
+          cards={notFoundCards}
+          showNav={false}
+        />
+      </>
     )
   }
 
   return (
-    <ResourcesPage
-      heroTag="Resources"
-      heroTitle="CrispAI + n8n"
-      heroSubtitle="Choose a resource page for appointment booking, email scrapper, outbound calls, or business intelligence"
-      cards={homeCards}
-      showNav={true}
-    />
+    <>
+      <Seo {...seo} />
+      <ResourcesPage
+        heroTag="Resources"
+        heroTitle="CrispAI + n8n"
+        heroSubtitle="Choose a resource page for appointment booking, email scrapper, outbound calls, or business intelligence"
+        cards={homeCards}
+        showNav={true}
+      />
+    </>
   )
 }
 
